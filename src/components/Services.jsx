@@ -1,60 +1,88 @@
+import {
+  FaTools,
+  FaWarehouse,
+  FaIndustry,
+  FaWrench,
+  FaBuilding,
+  FaHammer,
+} from "react-icons/fa";
+
 function Services() {
   const services = [
     {
+      icon: <FaHammer size={45} />,
       title: "MS Gates",
-      description: "Strong and durable MS Gate fabrication for homes and industries.",
+      desc: "Custom designed strong and stylish MS Gates."
     },
     {
+      icon: <FaTools size={45} />,
       title: "SS Railings",
-      description: "Modern stainless steel railings with premium finishing.",
+      desc: "Modern stainless steel railings for homes and offices."
     },
     {
+      icon: <FaWarehouse size={45} />,
       title: "Industrial Shed",
-      description: "Heavy-duty industrial shed fabrication and installation.",
+      desc: "Heavy-duty industrial shed fabrication and installation."
     },
     {
+      icon: <FaIndustry size={45} />,
       title: "Steel Structure",
-      description: "High-quality steel structures for commercial projects.",
+      desc: "Reliable steel structures for commercial projects."
     },
     {
+      icon: <FaBuilding size={45} />,
       title: "Factory Fabrication",
-      description: "Professional fabrication work for factories and workshops.",
+      desc: "Professional fabrication work for factories and industries."
     },
     {
+      icon: <FaWrench size={45} />,
       title: "Repair & Maintenance",
-      description: "All types of welding repair and maintenance services.",
+      desc: "Quick repair and maintenance services with quality work."
     },
   ];
 
   return (
     <section
       id="services"
-      className="bg-black text-white py-20"
+      className="bg-gradient-to-b from-black via-zinc-900 to-black text-white py-24"
     >
       <div className="max-w-7xl mx-auto px-6">
 
-        <h2 className="text-5xl font-bold text-center text-orange-500 mb-4">
-          Our Services
-        </h2>
+        <div className="text-center mb-16">
+          <p className="text-orange-500 font-semibold uppercase tracking-widest">
+            Our Services
+          </p>
 
-        <p className="text-center text-gray-400 mb-12">
-          We provide professional welding and fabrication solutions.
-        </p>
+          <h2 className="text-5xl font-extrabold mt-3">
+            What We Offer
+          </h2>
 
-        <div className="grid md:grid-cols-3 sm:grid-cols-2 gap-8">
+          <p className="text-gray-400 mt-5 max-w-2xl mx-auto">
+            We deliver high-quality welding and fabrication services for
+            residential, commercial and industrial projects.
+          </p>
+        </div>
 
-          {services.map((service, index) => (
+        <div className="grid md:grid-cols-3 gap-8">
+
+          {services.map((item, index) => (
             <div
               key={index}
-              className="bg-zinc-900 p-8 rounded-xl shadow-lg hover:scale-105 transition duration-300 border border-zinc-800 hover:border-orange-500"
+              className="bg-zinc-900 border border-zinc-700 hover:border-orange-500 rounded-2xl p-8 transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-orange-500/20"
             >
-              <h3 className="text-2xl font-bold text-orange-500 mb-4">
-                {service.title}
+
+              <div className="text-orange-500 mb-6">
+                {item.icon}
+              </div>
+
+              <h3 className="text-2xl font-bold mb-4">
+                {item.title}
               </h3>
 
-              <p className="text-gray-300">
-                {service.description}
+              <p className="text-gray-400 leading-7">
+                {item.desc}
               </p>
+
             </div>
           ))}
 
