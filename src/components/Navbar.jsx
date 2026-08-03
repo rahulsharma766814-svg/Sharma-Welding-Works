@@ -1,68 +1,91 @@
-import { FaPhoneAlt, FaBars, FaTimes } from "react-icons/fa";
 import { useState } from "react";
+import { FaPhoneAlt, FaBars, FaTimes } from "react-icons/fa";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-black/80 backdrop-blur-lg border-b border-orange-500/20 z-50 shadow-xl">
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <nav className="fixed top-0 left-0 w-full bg-[#0B0F19]/95 backdrop-blur-md border-b border-[#6B7280] z-50">
+
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
 
         {/* Logo */}
-        <a href="#home" className="cursor-pointer">
-          <h1 className="text-3xl font-extrabold tracking-wider text-orange-500">
+
+        <a href="#home">
+          <h1 className="text-3xl font-extrabold tracking-widest text-[#C0C0C0]">
             SHARMA
           </h1>
-          <p className="text-sm text-gray-300 -mt-1">
-            Welding Works
+
+          <p className="text-sm text-gray-300 tracking-[5px]">
+            WELDING WORKS
           </p>
         </a>
 
         {/* Desktop Menu */}
-        <ul className="hidden lg:flex items-center gap-8 text-white font-semibold">
+
+        <ul className="hidden md:flex gap-8 text-white font-semibold">
+
           <li>
-            <a href="#home" className="hover:text-orange-500 transition">
+            <a
+              href="#home"
+              className="hover:text-[#C0C0C0] transition"
+            >
               Home
             </a>
           </li>
 
           <li>
-            <a href="#about" className="hover:text-orange-500 transition">
+            <a
+              href="#about"
+              className="hover:text-[#C0C0C0] transition"
+            >
               About
             </a>
           </li>
 
           <li>
-            <a href="#services" className="hover:text-orange-500 transition">
+            <a
+              href="#services"
+              className="hover:text-[#C0C0C0] transition"
+            >
               Services
             </a>
           </li>
 
           <li>
-            <a href="#gallery" className="hover:text-orange-500 transition">
+            <a
+              href="#gallery"
+              className="hover:text-[#C0C0C0] transition"
+            >
               Gallery
             </a>
           </li>
 
           <li>
-            <a href="#contact" className="hover:text-orange-500 transition">
+            <a
+              href="#contact"
+              className="hover:text-[#C0C0C0] transition"
+            >
               Contact
             </a>
           </li>
+
         </ul>
 
         {/* Desktop Call Button */}
+
         <a
           href="tel:+917668148701"
-          className="hidden lg:flex items-center gap-2 bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full font-bold transition duration-300 shadow-lg shadow-orange-500/40 hover:scale-105"
+          className="hidden md:flex items-center gap-2 bg-[#C0C0C0] text-black px-6 py-3 rounded-full font-bold hover:bg-[#9CA3AF] transition"
         >
           <FaPhoneAlt />
           Call Now
         </a>
 
         {/* Mobile Button */}
+
         <button
-          className="lg:hidden text-2xl text-orange-500"
+          className="md:hidden text-[#C0C0C0] text-2xl"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <FaTimes /> : <FaBars />}
@@ -71,61 +94,56 @@ function Navbar() {
       </div>
 
       {/* Mobile Menu */}
+
       {menuOpen && (
-        <div className="lg:hidden bg-zinc-900 border-t border-zinc-700">
 
-          <a
-            href="#home"
-            className="block px-6 py-4 text-white hover:bg-orange-500"
-            onClick={() => setMenuOpen(false)}
-          >
-            Home
-          </a>
+        <div className="md:hidden bg-[#111827] border-t border-[#6B7280]">
 
-          <a
-            href="#about"
-            className="block px-6 py-4 text-white hover:bg-orange-500"
-            onClick={() => setMenuOpen(false)}
-          >
-            About
-          </a>
+          <ul className="flex flex-col items-center gap-6 py-8 text-white font-semibold">
 
-          <a
-            href="#services"
-            className="block px-6 py-4 text-white hover:bg-orange-500"
-            onClick={() => setMenuOpen(false)}
-          >
-            Services
-          </a>
+            <li>
+              <a href="#home" onClick={() => setMenuOpen(false)}>
+                Home
+              </a>
+            </li>
 
-          <a
-            href="#gallery"
-            className="block px-6 py-4 text-white hover:bg-orange-500"
-            onClick={() => setMenuOpen(false)}
-          >
-            Gallery
-          </a>
+            <li>
+              <a href="#about" onClick={() => setMenuOpen(false)}>
+                About
+              </a>
+            </li>
 
-          <a
-            href="#contact"
-            className="block px-6 py-4 text-white hover:bg-orange-500"
-            onClick={() => setMenuOpen(false)}
-          >
-            Contact
-          </a>
+            <li>
+              <a href="#services" onClick={() => setMenuOpen(false)}>
+                Services
+              </a>
+            </li>
 
-          <div className="p-6">
+            <li>
+              <a href="#gallery" onClick={() => setMenuOpen(false)}>
+                Gallery
+              </a>
+            </li>
+
+            <li>
+              <a href="#contact" onClick={() => setMenuOpen(false)}>
+                Contact
+              </a>
+            </li>
+
             <a
               href="tel:+917668148701"
-              className="flex justify-center items-center gap-2 bg-orange-500 hover:bg-orange-600 py-3 rounded-full font-bold"
+              className="bg-[#C0C0C0] text-black px-6 py-3 rounded-full font-bold"
             >
-              <FaPhoneAlt />
               Call Now
             </a>
-          </div>
+
+          </ul>
 
         </div>
+
       )}
+
     </nav>
   );
 }

@@ -1,10 +1,10 @@
 import {
-  FaCheckCircle,
   FaUserTie,
   FaAward,
   FaClock,
   FaTools,
   FaShieldAlt,
+  FaCheckCircle,
 } from "react-icons/fa";
 
 function WhyChooseUs() {
@@ -16,64 +16,70 @@ function WhyChooseUs() {
     },
     {
       icon: <FaAward />,
-      title: "Best Quality",
-      desc: "Premium quality fabrication using strong materials.",
+      title: "Premium Quality",
+      desc: "High quality fabrication with strong materials and perfect finishing.",
     },
     {
       icon: <FaClock />,
       title: "On-Time Delivery",
-      desc: "We always complete projects on schedule.",
+      desc: "We complete every project within the promised time.",
     },
     {
       icon: <FaTools />,
       title: "Modern Equipment",
-      desc: "Latest welding machines and fabrication tools.",
+      desc: "Latest welding machines and fabrication tools for precision work.",
     },
     {
       icon: <FaShieldAlt />,
       title: "Trusted Service",
-      desc: "Reliable work with complete customer satisfaction.",
+      desc: "Reliable workmanship with complete customer satisfaction.",
     },
     {
       icon: <FaCheckCircle />,
-      title: "Affordable Price",
-      desc: "Best quality work at reasonable prices.",
+      title: "Affordable Pricing",
+      desc: "Premium quality services at competitive and transparent prices.",
     },
   ];
 
   return (
     <section
-      className="bg-gradient-to-b from-zinc-900 to-black text-white py-24"
+      id="why"
+      className="bg-[#111827] text-white py-24"
     >
       <div className="max-w-7xl mx-auto px-6">
 
+        {/* Heading */}
+
         <div className="text-center mb-16">
 
-          <p className="text-orange-500 uppercase tracking-widest font-semibold">
+          <p className="text-[#C0C0C0] uppercase tracking-[5px] font-semibold">
             Why Choose Us
           </p>
 
-          <h2 className="text-5xl font-extrabold mt-4">
+          <h2 className="text-5xl font-bold mt-4">
             Trusted Welding Experts
           </h2>
 
-          <p className="text-gray-400 mt-5 max-w-2xl mx-auto">
+          <p className="text-gray-400 mt-5 max-w-3xl mx-auto leading-8">
             We provide professional welding and fabrication services with
-            quality workmanship, affordable pricing and timely delivery.
+            premium quality workmanship, affordable pricing and timely
+            project completion.
           </p>
 
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        {/* Cards */}
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
           {features.map((item, index) => (
 
             <div
               key={index}
-              className="bg-zinc-900 border border-zinc-700 hover:border-orange-500 rounded-2xl p-8 text-center transition duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-orange-500/20"
+              className="bg-[#1F2937] border border-[#6B7280] rounded-3xl p-8 hover:border-[#C0C0C0] hover:-translate-y-2 transition-all duration-300 shadow-lg"
             >
 
-              <div className="text-5xl text-orange-500 flex justify-center mb-6">
+              <div className="w-20 h-20 rounded-full bg-[#374151] flex items-center justify-center text-4xl text-[#C0C0C0] mb-6">
                 {item.icon}
               </div>
 
@@ -88,6 +94,29 @@ function WhyChooseUs() {
             </div>
 
           ))}
+
+        </div>
+
+        {/* Bottom CTA */}
+
+        <div className="mt-20 bg-[#1F2937] border border-[#6B7280] rounded-3xl p-10 text-center">
+
+          <h3 className="text-4xl font-bold">
+            Need Professional Welding Services?
+          </h3>
+
+          <p className="text-gray-400 mt-5 max-w-2xl mx-auto leading-8">
+            Contact Sharma Welding Works today for high-quality fabrication,
+            industrial sheds, steel structures, MS gates, SS railings and
+            custom welding solutions.
+          </p>
+
+          <a
+            href="#contact"
+            className="inline-block mt-8 bg-[#C0C0C0] text-black px-8 py-4 rounded-xl font-bold hover:bg-[#9CA3AF] transition"
+          >
+            Get Free Quote
+          </a>
 
         </div>
 

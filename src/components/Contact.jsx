@@ -1,78 +1,157 @@
+import {
+  FaPhoneAlt,
+  FaEnvelope,
+  FaMapMarkerAlt,
+  FaWhatsapp,
+} from "react-icons/fa";
+
 function Contact() {
   return (
     <section
       id="contact"
-      className="bg-[#0F172A] text-white py-20"
+      className="bg-gradient-to-b from-black to-[#0B0F19] text-white py-24"
     >
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Heading */}
-        <div className="text-center mb-12">
-          <h2 className="text-5xl font-bold text-[#D97706]">
+
+        <div className="text-center mb-16">
+
+          <p className="text-[#C0C0C0] uppercase tracking-[5px] font-semibold">
             Contact Us
+          </p>
+
+          <h2 className="text-5xl font-bold mt-4">
+            Let's Build Something Strong Together
           </h2>
 
-          <p className="text-gray-300 mt-4">
-            Fill out the form below and our team will contact you shortly.
+          <p className="text-gray-400 mt-5 max-w-3xl mx-auto">
+            Contact Sharma Welding Works for premium welding and fabrication
+            services. We are always ready to help.
           </p>
+
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-12">
 
           {/* Left Side */}
-          <div className="flex flex-col justify-center">
 
-            <h3 className="text-4xl font-bold text-[#D97706] mb-6">
-              Get Free Quote
+          <div className="bg-[#1F2937] border border-[#6B7280] rounded-3xl p-8">
+
+            <h3 className="text-3xl font-bold text-[#C0C0C0] mb-8">
+              Contact Information
             </h3>
 
-            <p className="text-gray-300 text-lg leading-8">
-              Sharma Welding Works provides professional fabrication and welding
-              services for Residential, Commercial and Industrial projects.
-            </p>
+            <div className="space-y-6">
 
-            <ul className="mt-8 space-y-4 text-lg text-gray-300">
-              <li>✔ MS Gate Fabrication</li>
-              <li>✔ SS Railing</li>
-              <li>✔ Industrial Shed</li>
-              <li>✔ Steel Structure</li>
-              <li>✔ Repair & Maintenance</li>
-            </ul>
+              <div className="flex items-center gap-4">
+                <FaPhoneAlt className="text-[#C0C0C0] text-2xl" />
+                <a
+                  href="tel:+917668148701"
+                  className="hover:text-[#C0C0C0]"
+                >
+                  +91 7668148701
+                </a>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <FaPhoneAlt className="text-[#C0C0C0] text-2xl" />
+                <a
+                  href="tel:+917500657357"
+                  className="hover:text-[#C0C0C0]"
+                >
+                  +91 7500657357
+                </a>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <FaEnvelope className="text-[#C0C0C0] text-2xl" />
+                <span>sharmaweldingworks@gmail.com</span>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <FaMapMarkerAlt className="text-[#C0C0C0] text-2xl" />
+                <span>Uttar Pradesh, India</span>
+              </div>
+
+            </div>
+
+            {/* Buttons */}
+
+            <div className="flex gap-4 mt-10">
+
+              <a
+                href="https://wa.me/917668148701"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl font-bold transition"
+              >
+                <FaWhatsapp />
+                WhatsApp
+              </a>
+
+              <a
+                href="tel:+917668148701"
+                className="bg-[#C0C0C0] text-black px-6 py-3 rounded-xl font-bold hover:bg-gray-300 transition"
+              >
+                Call Now
+              </a>
+
+            </div>
+
+            {/* Google Map */}
+
+            <div className="mt-10 rounded-2xl overflow-hidden border border-[#6B7280]">
+
+              <iframe
+                title="Google Map"
+                src="https://www.google.com/maps?q=Uttar+Pradesh&output=embed"
+                width="100%"
+                height="300"
+                loading="lazy"
+              ></iframe>
+
+            </div>
 
           </div>
 
           {/* Right Side Form */}
-          <div className="bg-[#1E293B] p-8 rounded-2xl border border-[#334155]">
+
+          <div className="bg-[#1F2937] border border-[#6B7280] rounded-3xl p-8">
+
+            <h3 className="text-3xl font-bold text-[#C0C0C0] mb-8">
+              Send Inquiry
+            </h3>
 
             <form className="space-y-5">
 
               <input
                 type="text"
                 placeholder="Your Name"
-                className="w-full p-4 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#D97706] outline-none"
+                className="w-full bg-[#111827] border border-[#6B7280] rounded-xl p-4 outline-none focus:border-[#C0C0C0]"
               />
 
               <input
                 type="email"
                 placeholder="Your Email"
-                className="w-full p-4 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#D97706] outline-none"
+                className="w-full bg-[#111827] border border-[#6B7280] rounded-xl p-4 outline-none focus:border-[#C0C0C0]"
               />
 
               <input
                 type="tel"
                 placeholder="Phone Number"
-                className="w-full p-4 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#D97706] outline-none"
+                className="w-full bg-[#111827] border border-[#6B7280] rounded-xl p-4 outline-none focus:border-[#C0C0C0]"
               />
 
               <textarea
-                rows="5"
+                rows="6"
                 placeholder="Write Your Requirement..."
-                className="w-full p-4 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#D97706] outline-none"
+                className="w-full bg-[#111827] border border-[#6B7280] rounded-xl p-4 outline-none focus:border-[#C0C0C0]"
               ></textarea>
 
               <button
                 type="submit"
-                className="w-full bg-[#B45309] hover:bg-[#D97706] py-4 rounded-xl font-bold text-lg transition"
+                className="w-full bg-[#C0C0C0] text-black py-4 rounded-xl font-bold hover:bg-gray-300 transition"
               >
                 Send Inquiry
               </button>

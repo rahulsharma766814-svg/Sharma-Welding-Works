@@ -1,90 +1,111 @@
 import {
-  FaTools,
   FaWarehouse,
   FaIndustry,
-  FaWrench,
-  FaBuilding,
+  FaTools,
+  FaDoorOpen,
+  FaGripLinesVertical,
   FaHammer,
 } from "react-icons/fa";
 
 function Services() {
   const services = [
     {
-      icon: <FaHammer size={45} />,
+      icon: <FaDoorOpen />,
       title: "MS Gates",
-      desc: "Custom designed strong and stylish MS Gates."
+      desc: "Heavy duty MS gates with modern design and premium finishing.",
     },
     {
-      icon: <FaTools size={45} />,
+      icon: <FaGripLinesVertical />,
       title: "SS Railings",
-      desc: "Modern stainless steel railings for homes and offices."
+      desc: "Stylish stainless steel railings for homes, offices and buildings.",
     },
     {
-      icon: <FaWarehouse size={45} />,
+      icon: <FaWarehouse />,
       title: "Industrial Shed",
-      desc: "Heavy-duty industrial shed fabrication and installation."
+      desc: "Strong industrial sheds with high quality fabrication work.",
     },
     {
-      icon: <FaIndustry size={45} />,
+      icon: <FaIndustry />,
       title: "Steel Structure",
-      desc: "Reliable steel structures for commercial projects."
+      desc: "Industrial steel structures for factories and commercial projects.",
     },
     {
-      icon: <FaBuilding size={45} />,
-      title: "Factory Fabrication",
-      desc: "Professional fabrication work for factories and industries."
+      icon: <FaHammer />,
+      title: "Fabrication Work",
+      desc: "Complete fabrication work according to customer requirements.",
     },
     {
-      icon: <FaWrench size={45} />,
+      icon: <FaTools />,
       title: "Repair & Maintenance",
-      desc: "Quick repair and maintenance services with quality work."
+      desc: "Professional welding repair and maintenance services.",
     },
   ];
 
   return (
     <section
       id="services"
-      className="bg-gradient-to-b from-black via-zinc-900 to-black text-white py-24"
+      className="bg-[#0B0F19] text-white py-24"
     >
       <div className="max-w-7xl mx-auto px-6">
 
+        {/* Heading */}
+
         <div className="text-center mb-16">
-          <p className="text-orange-500 font-semibold uppercase tracking-widest">
+
+          <p className="text-[#C0C0C0] uppercase tracking-[5px] font-semibold">
             Our Services
           </p>
 
-          <h2 className="text-5xl font-extrabold mt-3">
-            What We Offer
+          <h2 className="text-5xl font-bold mt-4">
+            What We Provide
           </h2>
 
-          <p className="text-gray-400 mt-5 max-w-2xl mx-auto">
-            We deliver high-quality welding and fabrication services for
-            residential, commercial and industrial projects.
+          <p className="text-gray-400 mt-5 max-w-3xl mx-auto">
+            We provide complete welding and fabrication solutions
+            for residential, commercial and industrial projects.
           </p>
+
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        {/* Services */}
 
-          {services.map((item, index) => (
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          {services.map((service, index) => (
+
             <div
               key={index}
-              className="bg-zinc-900 border border-zinc-700 hover:border-orange-500 rounded-2xl p-8 transition duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-orange-500/20"
+              className="bg-[#1F2937] border border-[#6B7280] rounded-3xl p-8 hover:border-[#C0C0C0] hover:-translate-y-2 transition duration-300 shadow-lg"
             >
 
-              <div className="text-orange-500 mb-6">
-                {item.icon}
+              <div className="text-5xl text-[#C0C0C0] mb-6">
+                {service.icon}
               </div>
 
               <h3 className="text-2xl font-bold mb-4">
-                {item.title}
+                {service.title}
               </h3>
 
               <p className="text-gray-400 leading-7">
-                {item.desc}
+                {service.desc}
               </p>
 
             </div>
+
           ))}
+
+        </div>
+
+        {/* Bottom CTA */}
+
+        <div className="text-center mt-16">
+
+          <a
+            href="#contact"
+            className="inline-block bg-[#C0C0C0] text-black px-8 py-4 rounded-xl font-bold hover:bg-[#9CA3AF] transition"
+          >
+            Get Free Quote
+          </a>
 
         </div>
 
